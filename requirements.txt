@@ -1,0 +1,2 @@
+# No dependencies - this project uses only the Python standard library.
+# Python 3.8+ is enough; there is nothing to pip install.
